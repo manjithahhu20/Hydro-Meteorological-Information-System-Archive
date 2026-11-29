@@ -684,3 +684,4 @@ hour_utc,hour_local,observed_at_utc,observed_at_local,local_utc_offset,device,de
 2026-11-29 19:30:00,2026-11-30 01:00:00,2026-11-29 20:04:00,2026-11-30 01:34:00,+05:30,IDT,IDT,Pulipanchakal Bridge,,Irrigation Department,Batticaloa,,7.8634,81.5063,1.76,m,2026-11-29 20:05:56,,m3/s,,
 2026-11-29 20:30:00,2026-11-30 02:00:00,2026-11-29 20:59:00,2026-11-30 02:29:00,+05:30,IDT,IDT,Pulipanchakal Bridge,,Irrigation Department,Batticaloa,,7.8634,81.5063,1.76,m,2026-11-29 21:05:43,,m3/s,,
 2026-11-29 21:30:00,2026-11-30 03:00:00,2026-11-29 21:59:00,2026-11-30 03:29:00,+05:30,IDT,IDT,Pulipanchakal Bridge,,Irrigation Department,Batticaloa,,7.8634,81.5063,1.75,m,2026-11-29 22:06:05,,m3/s,,
+2026-11-29 22:30:00,2026-11-30 04:00:00,2026-11-29 22:54:00,2026-11-30 04:24:00,+05:30,IDT,IDT,Pulipanchakal Bridge,,Irrigation Department,Batticaloa,,7.8634,81.5063,1.73,m,2026-11-29 23:05:49,,m3/s,,
