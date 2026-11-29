@@ -659,7 +659,7 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-28 12:30:00,2026-11-28 18:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-28 13:05:18
 2026-11-28 13:30:00,2026-11-28 19:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-28 14:05:20
 2026-11-28 14:30:00,2026-11-28 20:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0.2,2026-11-28 16:05:17
-2026-11-28 15:30:00,2026-11-28 21:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,1.8,2026-11-28 17:05:28
+2026-11-28 15:30:00,2026-11-28 21:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,1.4,2026-11-29 16:05:18
 2026-11-28 16:30:00,2026-11-28 22:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-28 17:05:28
 2026-11-28 17:30:00,2026-11-28 23:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-28 18:05:18
 2026-11-28 18:30:00,2026-11-29 00:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-28 19:05:18
@@ -682,4 +682,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-29 11:30:00,2026-11-29 17:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-29 12:05:17
 2026-11-29 12:30:00,2026-11-29 18:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-29 13:05:20
 2026-11-29 13:30:00,2026-11-29 19:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0.2,2026-11-29 15:05:20
-2026-11-29 14:30:00,2026-11-29 20:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0,2026-11-29 15:05:20
+2026-11-29 14:30:00,2026-11-29 20:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,0.6,2026-11-29 16:05:18
+2026-11-29 15:30:00,2026-11-29 21:00:00,+05:30,IDL,IDL,Rugam Unit Office,,Irrigation Department,Batticaloa,,7.6648,81.47941,1,2026-11-29 16:05:18
