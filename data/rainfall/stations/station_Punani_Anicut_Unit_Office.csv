@@ -621,11 +621,11 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-27 14:30:00,2026-11-27 20:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-27 15:05:26
 2026-11-27 15:30:00,2026-11-27 21:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-27 16:05:19
 2026-11-27 16:30:00,2026-11-27 22:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-27 17:05:25
-2026-11-27 17:30:00,2026-11-27 23:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0.2,2026-11-28 18:05:18
+2026-11-27 17:30:00,2026-11-27 23:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0.6,2026-11-29 00:12:44
 2026-11-27 18:30:00,2026-11-28 00:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-27 19:05:24
 2026-11-27 19:30:00,2026-11-28 01:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-27 20:05:18
 2026-11-27 20:30:00,2026-11-28 02:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0.8,2026-11-27 21:05:18
-2026-11-27 21:30:00,2026-11-28 03:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-28 22:05:20
+2026-11-27 21:30:00,2026-11-28 03:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0.4,2026-11-29 00:12:44
 2026-11-27 22:30:00,2026-11-28 04:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-27 23:05:19
 2026-11-27 23:30:00,2026-11-28 05:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-28 00:05:21
 2026-11-28 00:30:00,2026-11-28 06:00:00,+05:30,IDK,IDK,Punani Anicut Unit Office,,Irrigation Department,Batticaloa,,7.94622,81.39683,0,2026-11-28 01:05:18
