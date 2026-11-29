@@ -682,3 +682,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-28 21:30:00,2026-11-29 03:00:00,+05:30,ARGWFP 11,ARGWFP 11,ASC_Marichchukaddi,,Meteorology Department,Puttlam,,8.593528,79.948142,0,2026-11-28 22:05:20
 2026-11-28 22:30:00,2026-11-29 04:00:00,+05:30,ARGWFP 11,ARGWFP 11,ASC_Marichchukaddi,,Meteorology Department,Puttlam,,8.593528,79.948142,0,2026-11-28 23:05:26
 2026-11-28 23:30:00,2026-11-29 05:00:00,+05:30,ARGWFP 11,ARGWFP 11,ASC_Marichchukaddi,,Meteorology Department,Puttlam,,8.593528,79.948142,0,2026-11-29 00:05:16
+2026-11-29 00:30:00,2026-11-29 06:00:00,+05:30,ARGWFP 11,ARGWFP 11,ASC_Marichchukaddi,,Meteorology Department,Puttlam,,8.593528,79.948142,0,2026-11-29 01:05:20
