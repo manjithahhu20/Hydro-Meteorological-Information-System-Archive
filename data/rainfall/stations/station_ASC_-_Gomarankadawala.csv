@@ -272,3 +272,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-29 09:30:00,2026-11-29 15:00:00,+05:30,ARGTRI01,ARGTRI01,ASC - Gomarankadawala,,Meteorology Department,Trincomalee,,8.675238,80.958973,0,2026-11-29 10:05:17
 2026-11-29 10:30:00,2026-11-29 16:00:00,+05:30,ARGTRI01,ARGTRI01,ASC - Gomarankadawala,,Meteorology Department,Trincomalee,,8.675238,80.958973,0,2026-11-29 11:05:20
 2026-11-30 02:30:00,2026-11-30 08:00:00,+05:30,ARGTRI01,ARGTRI01,ASC - Gomarankadawala,,Meteorology Department,Trincomalee,,8.675238,80.958973,0,2026-11-30 03:05:18
+2026-11-30 03:30:00,2026-11-30 09:00:00,+05:30,ARGTRI01,ARGTRI01,ASC - Gomarankadawala,,Meteorology Department,Trincomalee,,8.675238,80.958973,0,2026-11-30 04:05:19
