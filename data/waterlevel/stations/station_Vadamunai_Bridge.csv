@@ -699,4 +699,5 @@ hour_utc,hour_local,observed_at_utc,observed_at_local,local_utc_offset,device,de
 2026-11-30 10:30:00,2026-11-30 16:00:00,2026-11-30 10:54:00,2026-11-30 16:24:00,+05:30,IDS,IDS,Vadamunai Bridge,,Irrigation Department,Batticaloa,,7.93874,81.25717,3.85,m,2026-11-30 11:05:52,,m3/s,,
 2026-11-30 11:30:00,2026-11-30 17:00:00,2026-11-30 12:09:00,2026-11-30 17:39:00,+05:30,IDS,IDS,Vadamunai Bridge,,Irrigation Department,Batticaloa,,7.93874,81.25717,3.83,m,2026-11-30 13:05:55,,m3/s,,
 2026-11-30 12:30:00,2026-11-30 18:00:00,2026-11-30 13:04:00,2026-11-30 18:34:00,+05:30,IDS,IDS,Vadamunai Bridge,,Irrigation Department,Batticaloa,,7.93874,81.25717,3.81,m,2026-11-30 14:05:54,,m3/s,,
-2026-11-30 13:30:00,2026-11-30 19:00:00,2026-11-30 13:34:00,2026-11-30 19:04:00,+05:30,IDS,IDS,Vadamunai Bridge,,Irrigation Department,Batticaloa,,7.93874,81.25717,3.8,m,2026-11-30 14:05:54,,m3/s,,
+2026-11-30 13:30:00,2026-11-30 19:00:00,2026-11-30 14:04:00,2026-11-30 19:34:00,+05:30,IDS,IDS,Vadamunai Bridge,,Irrigation Department,Batticaloa,,7.93874,81.25717,3.79,m,2026-11-30 15:05:55,,m3/s,,
+2026-11-30 14:30:00,2026-11-30 20:00:00,2026-11-30 14:34:00,2026-11-30 20:04:00,+05:30,IDS,IDS,Vadamunai Bridge,,Irrigation Department,Batticaloa,,7.93874,81.25717,3.79,m,2026-11-30 15:05:55,,m3/s,,
