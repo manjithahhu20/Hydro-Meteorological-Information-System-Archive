@@ -738,3 +738,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 07:30:00,2026-12-01 13:00:00,+05:30,ARGAPURA02,ARGAPURA02,Agrarian Servise Center Kapugollawa,,Meteorology Department,Anuradhapura,,8.655892,80.844496,2,2026-12-01 08:50:00
 2026-12-01 08:30:00,2026-12-01 14:00:00,+05:30,ARGAPURA02,ARGAPURA02,Agrarian Servise Center Kapugollawa,,Meteorology Department,Anuradhapura,,8.655892,80.844496,6,2026-12-01 10:05:22
 2026-12-01 09:30:00,2026-12-01 15:00:00,+05:30,ARGAPURA02,ARGAPURA02,Agrarian Servise Center Kapugollawa,,Meteorology Department,Anuradhapura,,8.655892,80.844496,0.5,2026-12-01 10:05:22
+2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGAPURA02,ARGAPURA02,Agrarian Servise Center Kapugollawa,,Meteorology Department,Anuradhapura,,8.655892,80.844496,0,2026-12-01 11:05:28
