@@ -614,3 +614,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 00:30:00,2026-12-01 06:00:00,+05:30,ARGMUL01,ARGMUL01,"W K K Lanka Co (pvt) Ltd, Oddusudan",,Meteorology Department,Mullaitivu,,9.136286,80.632426,0,2026-12-01 01:05:31
 2026-12-01 01:30:00,2026-12-01 07:00:00,+05:30,ARGMUL01,ARGMUL01,"W K K Lanka Co (pvt) Ltd, Oddusudan",,Meteorology Department,Mullaitivu,,9.136286,80.632426,0,2026-12-01 02:05:19
 2026-12-01 02:30:00,2026-12-01 08:00:00,+05:30,ARGMUL01,ARGMUL01,"W K K Lanka Co (pvt) Ltd, Oddusudan",,Meteorology Department,Mullaitivu,,9.136286,80.632426,0,2026-12-01 03:05:19
+2026-12-01 04:30:00,2026-12-01 10:00:00,+05:30,ARGMUL01,ARGMUL01,"W K K Lanka Co (pvt) Ltd, Oddusudan",,Meteorology Department,Mullaitivu,,9.136286,80.632426,0,2026-12-01 05:05:21
