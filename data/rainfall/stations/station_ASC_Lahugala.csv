@@ -741,3 +741,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 08:30:00,2026-12-01 14:00:00,+05:30,ARGWFP 03,ARGWFP 03,ASC_Lahugala,,Meteorology Department,Ampara,,6.878258,81.722683,6.5,2026-12-01 09:05:19
 2026-12-01 09:30:00,2026-12-01 15:00:00,+05:30,ARGWFP 03,ARGWFP 03,ASC_Lahugala,,Meteorology Department,Ampara,,6.878258,81.722683,0,2026-12-01 10:05:22
 2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGWFP 03,ARGWFP 03,ASC_Lahugala,,Meteorology Department,Ampara,,6.878258,81.722683,0,2026-12-01 11:05:28
+2026-12-01 11:30:00,2026-12-01 17:00:00,+05:30,ARGWFP 03,ARGWFP 03,ASC_Lahugala,,Meteorology Department,Ampara,,6.878258,81.722683,0,2026-12-01 12:05:20

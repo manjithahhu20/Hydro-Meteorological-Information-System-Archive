@@ -740,4 +740,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 07:30:00,2026-12-01 13:00:00,+05:30,ARGKALU11,ARGKALU11,"Ekkarella, Opanayake",,Meteorology Department,Ratnapura,,6.585556,80.650833,0,2026-12-01 08:05:22
 2026-12-01 08:30:00,2026-12-01 14:00:00,+05:30,ARGKALU11,ARGKALU11,"Ekkarella, Opanayake",,Meteorology Department,Ratnapura,,6.585556,80.650833,0,2026-12-01 08:50:00
 2026-12-01 09:30:00,2026-12-01 15:00:00,+05:30,ARGKALU11,ARGKALU11,"Ekkarella, Opanayake",,Meteorology Department,Ratnapura,,6.585556,80.650833,0,2026-12-01 10:05:22
-2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGKALU11,ARGKALU11,"Ekkarella, Opanayake",,Meteorology Department,Ratnapura,,6.585556,80.650833,16,2026-12-01 11:05:28
+2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGKALU11,ARGKALU11,"Ekkarella, Opanayake",,Meteorology Department,Ratnapura,,6.585556,80.650833,42.5,2026-12-01 12:05:20
+2026-12-01 11:30:00,2026-12-01 17:00:00,+05:30,ARGKALU11,ARGKALU11,"Ekkarella, Opanayake",,Meteorology Department,Ratnapura,,6.585556,80.650833,2.5,2026-12-01 12:05:20

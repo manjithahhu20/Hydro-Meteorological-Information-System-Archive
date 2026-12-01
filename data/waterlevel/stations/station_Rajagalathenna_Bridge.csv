@@ -719,4 +719,5 @@ hour_utc,hour_local,observed_at_utc,observed_at_local,local_utc_offset,device,de
 2026-12-01 07:30:00,2026-12-01 13:00:00,2026-12-01 08:04:00,2026-12-01 13:34:00,+05:30,IDQ,IDQ,Rajagalathenna Bridge,,Irrigation Department,Ampara,,7.47136,81.63304,1.49,m,2026-12-01 08:50:47,,m3/s,,
 2026-12-01 08:30:00,2026-12-01 14:00:00,2026-12-01 09:04:00,2026-12-01 14:34:00,+05:30,IDQ,IDQ,Rajagalathenna Bridge,,Irrigation Department,Ampara,,7.47136,81.63304,1.52,m,2026-12-01 08:50:47,,m3/s,,
 2026-12-01 09:30:00,2026-12-01 15:00:00,2026-12-01 10:09:00,2026-12-01 15:39:00,+05:30,IDQ,IDQ,Rajagalathenna Bridge,,Irrigation Department,Ampara,,7.47136,81.63304,1.53,m,2026-12-01 10:05:54,,m3/s,,
-2026-12-01 10:30:00,2026-12-01 16:00:00,2026-12-01 10:39:00,2026-12-01 16:09:00,+05:30,IDQ,IDQ,Rajagalathenna Bridge,,Irrigation Department,Ampara,,7.47136,81.63304,1.54,m,2026-12-01 11:05:49,,m3/s,,
+2026-12-01 10:30:00,2026-12-01 16:00:00,2026-12-01 11:04:00,2026-12-01 16:34:00,+05:30,IDQ,IDQ,Rajagalathenna Bridge,,Irrigation Department,Ampara,,7.47136,81.63304,1.55,m,2026-12-01 12:05:45,,m3/s,,
+2026-12-01 11:30:00,2026-12-01 17:00:00,2026-12-01 11:39:00,2026-12-01 17:09:00,+05:30,IDQ,IDQ,Rajagalathenna Bridge,,Irrigation Department,Ampara,,7.47136,81.63304,1.57,m,2026-12-01 12:05:45,,m3/s,,
