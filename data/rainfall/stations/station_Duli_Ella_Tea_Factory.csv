@@ -679,7 +679,7 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-29 06:30:00,2026-11-29 12:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,0,2026-11-29 07:05:18
 2026-11-29 07:30:00,2026-11-29 13:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,0,2026-11-29 08:05:21
 2026-11-29 08:30:00,2026-11-29 14:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,0,2026-11-29 09:05:19
-2026-11-29 09:30:00,2026-11-29 15:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,0,2026-11-30 10:05:18
+2026-11-29 09:30:00,2026-11-29 15:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,1,2026-12-01 08:50:00
 2026-11-29 10:30:00,2026-11-29 16:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,0,2026-11-29 11:05:20
 2026-11-29 11:30:00,2026-11-29 17:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,0,2026-11-29 12:05:17
 2026-11-29 12:30:00,2026-11-29 18:00:00,+05:30,ARGGIN08,ARGGIN08,Duli Ella Tea Factory,,Meteorology Department,Galle,,6.39083,80.39277,0,2026-11-29 13:05:20

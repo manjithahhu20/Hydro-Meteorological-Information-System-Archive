@@ -539,7 +539,7 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-24 05:30:00,2026-11-24 11:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-24 06:05:19
 2026-11-24 06:30:00,2026-11-24 12:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-24 07:05:18
 2026-11-24 07:30:00,2026-11-24 13:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,1.5,2026-11-24 09:05:23
-2026-11-24 08:30:00,2026-11-24 14:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,7,2026-11-26 02:01:41
+2026-11-24 08:30:00,2026-11-24 14:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,2,2026-12-01 08:50:00
 2026-11-24 09:30:00,2026-11-24 15:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,1,2026-11-26 02:01:41
 2026-11-24 10:30:00,2026-11-24 16:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,6.5,2026-11-26 02:01:41
 2026-11-24 11:30:00,2026-11-24 17:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0.5,2026-11-26 02:01:41
@@ -659,7 +659,7 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-29 09:30:00,2026-11-29 15:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-29 10:05:17
 2026-11-29 10:30:00,2026-11-29 16:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-29 11:05:20
 2026-11-29 11:30:00,2026-11-29 17:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-29 12:05:17
-2026-11-29 13:30:00,2026-11-29 19:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-30 14:05:20
+2026-11-29 13:30:00,2026-11-29 19:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0.5,2026-12-01 08:50:00
 2026-11-29 14:30:00,2026-11-29 20:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-29 16:05:18
 2026-11-29 15:30:00,2026-11-29 21:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-29 16:05:18
 2026-11-29 16:30:00,2026-11-29 22:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-11-29 17:05:19
@@ -702,3 +702,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 05:30:00,2026-12-01 11:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-12-01 06:05:19
 2026-12-01 06:30:00,2026-12-01 12:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-12-01 07:05:21
 2026-12-01 07:30:00,2026-12-01 13:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-12-01 08:05:22
+2026-12-01 08:30:00,2026-12-01 14:00:00,+05:30,ARGKALU19,ARGKALU19,Keselhenawa Police Station,,Meteorology Department,Kalutara,,6.654813,80.05838,0,2026-12-01 08:50:00
