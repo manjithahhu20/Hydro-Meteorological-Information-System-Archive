@@ -616,4 +616,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 18:30:00,2026-12-02 00:00:00,+05:30,ARGWFP 07,ARGWFP 07,ASC_Ayyithmalai North,,Meteorology Department,Batticaloa,,7.678533,81.5798,0,2026-12-01 19:05:22
 2026-12-01 19:30:00,2026-12-02 01:00:00,+05:30,ARGWFP 07,ARGWFP 07,ASC_Ayyithmalai North,,Meteorology Department,Batticaloa,,7.678533,81.5798,0,2026-12-01 20:05:23
 2026-12-01 20:30:00,2026-12-02 02:00:00,+05:30,ARGWFP 07,ARGWFP 07,ASC_Ayyithmalai North,,Meteorology Department,Batticaloa,,7.678533,81.5798,0.5,2026-12-01 21:05:23
-2026-12-01 21:30:00,2026-12-02 03:00:00,+05:30,ARGWFP 07,ARGWFP 07,ASC_Ayyithmalai North,,Meteorology Department,Batticaloa,,7.678533,81.5798,4.5,2026-12-01 22:05:34
+2026-12-01 21:30:00,2026-12-02 03:00:00,+05:30,ARGWFP 07,ARGWFP 07,ASC_Ayyithmalai North,,Meteorology Department,Batticaloa,,7.678533,81.5798,12,2026-12-01 23:05:21
+2026-12-01 22:30:00,2026-12-02 04:00:00,+05:30,ARGWFP 07,ARGWFP 07,ASC_Ayyithmalai North,,Meteorology Department,Batticaloa,,7.678533,81.5798,0,2026-12-01 23:05:21
