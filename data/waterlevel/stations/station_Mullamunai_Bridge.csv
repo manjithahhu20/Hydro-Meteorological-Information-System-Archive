@@ -709,4 +709,5 @@ hour_utc,hour_local,observed_at_utc,observed_at_local,local_utc_offset,device,de
 2026-11-30 20:30:00,2026-12-01 02:00:00,2026-11-30 21:19:00,2026-12-01 02:49:00,+05:30,IDV,IDV,Mullamunai Bridge,,Irrigation Department,Ampara,,7.67919,81.59334,0.56,m,2026-11-30 21:06:02,,m3/s,,
 2026-11-30 21:30:00,2026-12-01 03:00:00,2026-11-30 22:19:00,2026-12-01 03:49:00,+05:30,IDV,IDV,Mullamunai Bridge,,Irrigation Department,Ampara,,7.67919,81.59334,0.56,m,2026-11-30 22:06:00,,m3/s,,
 2026-11-30 22:30:00,2026-12-01 04:00:00,2026-11-30 23:14:00,2026-12-01 04:44:00,+05:30,IDV,IDV,Mullamunai Bridge,,Irrigation Department,Ampara,,7.67919,81.59334,0.56,m,2026-11-30 23:05:51,,m3/s,,
-2026-11-30 23:30:00,2026-12-01 05:00:00,2026-11-30 23:44:00,2026-12-01 05:14:00,+05:30,IDV,IDV,Mullamunai Bridge,,Irrigation Department,Ampara,,7.67919,81.59334,0.56,m,2026-12-01 00:06:08,,m3/s,,
+2026-11-30 23:30:00,2026-12-01 05:00:00,2026-12-01 00:14:00,2026-12-01 05:44:00,+05:30,IDV,IDV,Mullamunai Bridge,,Irrigation Department,Ampara,,7.67919,81.59334,0.56,m,2026-12-01 00:06:08,,m3/s,,
+2026-12-01 00:30:00,2026-12-01 06:00:00,2026-12-01 00:44:00,2026-12-01 06:14:00,+05:30,IDV,IDV,Mullamunai Bridge,,Irrigation Department,Ampara,,7.67919,81.59334,0.56,m,2026-12-01 01:06:16,,m3/s,,

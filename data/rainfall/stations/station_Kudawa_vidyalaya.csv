@@ -730,3 +730,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-11-30 21:30:00,2026-12-01 03:00:00,+05:30,ARGKALU06,ARGKALU06,Kudawa vidyalaya,,Meteorology Department,Ratnapura,,6.75007,80.49007,0,2026-11-30 22:05:19
 2026-11-30 22:30:00,2026-12-01 04:00:00,+05:30,ARGKALU06,ARGKALU06,Kudawa vidyalaya,,Meteorology Department,Ratnapura,,6.75007,80.49007,0,2026-11-30 23:05:19
 2026-11-30 23:30:00,2026-12-01 05:00:00,+05:30,ARGKALU06,ARGKALU06,Kudawa vidyalaya,,Meteorology Department,Ratnapura,,6.75007,80.49007,0,2026-12-01 00:05:23
+2026-12-01 00:30:00,2026-12-01 06:00:00,+05:30,ARGKALU06,ARGKALU06,Kudawa vidyalaya,,Meteorology Department,Ratnapura,,6.75007,80.49007,0,2026-12-01 01:05:31
