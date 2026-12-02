@@ -740,7 +740,7 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 07:30:00,2026-12-01 13:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,0,2026-12-01 08:05:22
 2026-12-01 08:30:00,2026-12-01 14:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,0,2026-12-01 08:50:00
 2026-12-01 09:30:00,2026-12-01 15:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,0,2026-12-01 10:05:22
-2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,10.5,2026-12-01 12:05:20
+2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,6,2026-12-02 11:05:22
 2026-12-01 11:30:00,2026-12-01 17:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,2.5,2026-12-01 13:05:21
 2026-12-01 12:30:00,2026-12-01 18:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,21.5,2026-12-01 13:05:21
 2026-12-01 13:30:00,2026-12-01 19:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,0,2026-12-01 14:05:19
@@ -764,3 +764,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-02 07:30:00,2026-12-02 13:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,0,2026-12-02 08:05:20
 2026-12-02 08:30:00,2026-12-02 14:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,18.5,2026-12-02 10:05:22
 2026-12-02 09:30:00,2026-12-02 15:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,1,2026-12-02 10:05:22
+2026-12-02 10:30:00,2026-12-02 16:00:00,+05:30,ARGNILWALA07,ARGNILWALA07,Derangala Tea Factory,,Meteorology Department,Matara,,6.25711,80.45008,0,2026-12-02 11:05:22
