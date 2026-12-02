@@ -732,7 +732,7 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 09:30:00,2026-12-01 15:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-01 10:05:22
 2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-01 11:05:28
 2026-12-01 11:30:00,2026-12-01 17:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-02 12:05:24
-2026-12-01 12:30:00,2026-12-01 18:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,5,2026-12-01 13:05:21
+2026-12-01 12:30:00,2026-12-01 18:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-02 13:05:20
 2026-12-01 13:30:00,2026-12-01 19:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-01 14:05:19
 2026-12-01 14:30:00,2026-12-01 20:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-01 15:05:20
 2026-12-01 15:30:00,2026-12-01 21:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-01 16:05:20
@@ -756,3 +756,4 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-02 09:30:00,2026-12-02 15:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,1,2026-12-02 10:05:22
 2026-12-02 10:30:00,2026-12-02 16:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0.5,2026-12-02 11:05:22
 2026-12-02 11:30:00,2026-12-02 17:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-02 12:05:24
+2026-12-02 12:30:00,2026-12-02 18:00:00,+05:30,ARGGIN09,ARGGIN09,Dellawa Tea Factory,,Meteorology Department,Galle,,6.32277,80.43111,0,2026-12-02 13:05:20
