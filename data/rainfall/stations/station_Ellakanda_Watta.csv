@@ -754,4 +754,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-02 05:30:00,2026-12-02 11:00:00,+05:30,ARGGIN06,ARGGIN06,Ellakanda Watta,,Meteorology Department,Galle,,6.215,80.23083,0,2026-12-02 06:05:18
 2026-12-02 06:30:00,2026-12-02 12:00:00,+05:30,ARGGIN06,ARGGIN06,Ellakanda Watta,,Meteorology Department,Galle,,6.215,80.23083,7,2026-12-02 08:05:20
 2026-12-02 07:30:00,2026-12-02 13:00:00,+05:30,ARGGIN06,ARGGIN06,Ellakanda Watta,,Meteorology Department,Galle,,6.215,80.23083,53.5,2026-12-02 09:05:19
-2026-12-02 08:30:00,2026-12-02 14:00:00,+05:30,ARGGIN06,ARGGIN06,Ellakanda Watta,,Meteorology Department,Galle,,6.215,80.23083,13,2026-12-02 09:05:19
+2026-12-02 08:30:00,2026-12-02 14:00:00,+05:30,ARGGIN06,ARGGIN06,Ellakanda Watta,,Meteorology Department,Galle,,6.215,80.23083,15,2026-12-02 10:05:22
+2026-12-02 09:30:00,2026-12-02 15:00:00,+05:30,ARGGIN06,ARGGIN06,Ellakanda Watta,,Meteorology Department,Galle,,6.215,80.23083,0,2026-12-02 10:05:22

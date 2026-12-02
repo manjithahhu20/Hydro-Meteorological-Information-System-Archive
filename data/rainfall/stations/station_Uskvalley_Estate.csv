@@ -647,4 +647,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-02 05:30:00,2026-12-02 11:00:00,+05:30,ARGKALU27,ARGKALU27,Uskvalley Estate,,Meteorology Department,Kalutara,,6.569363,80.238306,0,2026-12-02 06:05:18
 2026-12-02 06:30:00,2026-12-02 12:00:00,+05:30,ARGKALU27,ARGKALU27,Uskvalley Estate,,Meteorology Department,Kalutara,,6.569363,80.238306,2,2026-12-02 08:05:20
 2026-12-02 07:30:00,2026-12-02 13:00:00,+05:30,ARGKALU27,ARGKALU27,Uskvalley Estate,,Meteorology Department,Kalutara,,6.569363,80.238306,8.5,2026-12-02 09:05:19
-2026-12-02 08:30:00,2026-12-02 14:00:00,+05:30,ARGKALU27,ARGKALU27,Uskvalley Estate,,Meteorology Department,Kalutara,,6.569363,80.238306,1,2026-12-02 09:05:19
+2026-12-02 08:30:00,2026-12-02 14:00:00,+05:30,ARGKALU27,ARGKALU27,Uskvalley Estate,,Meteorology Department,Kalutara,,6.569363,80.238306,1.5,2026-12-02 10:05:22
+2026-12-02 09:30:00,2026-12-02 15:00:00,+05:30,ARGKALU27,ARGKALU27,Uskvalley Estate,,Meteorology Department,Kalutara,,6.569363,80.238306,1.5,2026-12-02 10:05:22
