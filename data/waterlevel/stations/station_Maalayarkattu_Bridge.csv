@@ -739,4 +739,5 @@ hour_utc,hour_local,observed_at_utc,observed_at_local,local_utc_offset,device,de
 2026-12-02 02:30:00,2026-12-02 08:00:00,2026-12-02 03:04:00,2026-12-02 08:34:00,+05:30,IDP,IDP,Maalayarkattu Bridge,,Irrigation Department,Ampara,,7.434,81.69227,1.37,m,2026-12-02 04:08:29,,m3/s,,
 2026-12-02 03:30:00,2026-12-02 09:00:00,2026-12-02 04:04:00,2026-12-02 09:34:00,+05:30,IDP,IDP,Maalayarkattu Bridge,,Irrigation Department,Ampara,,7.434,81.69227,1.43,m,2026-12-02 05:05:54,,m3/s,,
 2026-12-02 04:30:00,2026-12-02 10:00:00,2026-12-02 05:04:00,2026-12-02 10:34:00,+05:30,IDP,IDP,Maalayarkattu Bridge,,Irrigation Department,Ampara,,7.434,81.69227,1.46,m,2026-12-02 06:05:50,,m3/s,,
-2026-12-02 05:30:00,2026-12-02 11:00:00,2026-12-02 05:39:00,2026-12-02 11:09:00,+05:30,IDP,IDP,Maalayarkattu Bridge,,Irrigation Department,Ampara,,7.434,81.69227,1.54,m,2026-12-02 06:05:50,,m3/s,,
+2026-12-02 05:30:00,2026-12-02 11:00:00,2026-12-02 06:09:00,2026-12-02 11:39:00,+05:30,IDP,IDP,Maalayarkattu Bridge,,Irrigation Department,Ampara,,7.434,81.69227,1.57,m,2026-12-02 07:05:59,,m3/s,,
+2026-12-02 06:30:00,2026-12-02 12:00:00,2026-12-02 06:34:00,2026-12-02 12:04:00,+05:30,IDP,IDP,Maalayarkattu Bridge,,Irrigation Department,Ampara,,7.434,81.69227,1.59,m,2026-12-02 07:05:59,,m3/s,,
