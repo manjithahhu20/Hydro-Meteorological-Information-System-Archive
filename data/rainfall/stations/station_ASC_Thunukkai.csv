@@ -753,4 +753,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 20:30:00,2026-12-02 02:00:00,+05:30,ARGWFP 20,ARGWFP 20,ASC_Thunukkai,,Meteorology Department,Mullaitivu,,9.143488,80.27504,1,2026-12-01 22:05:34
 2026-12-01 21:30:00,2026-12-02 03:00:00,+05:30,ARGWFP 20,ARGWFP 20,ASC_Thunukkai,,Meteorology Department,Mullaitivu,,9.143488,80.27504,0,2026-12-01 22:05:34
 2026-12-01 22:30:00,2026-12-02 04:00:00,+05:30,ARGWFP 20,ARGWFP 20,ASC_Thunukkai,,Meteorology Department,Mullaitivu,,9.143488,80.27504,10,2026-12-02 00:05:21
-2026-12-01 23:30:00,2026-12-02 05:00:00,+05:30,ARGWFP 20,ARGWFP 20,ASC_Thunukkai,,Meteorology Department,Mullaitivu,,9.143488,80.27504,0.5,2026-12-02 00:05:21
+2026-12-01 23:30:00,2026-12-02 05:00:00,+05:30,ARGWFP 20,ARGWFP 20,ASC_Thunukkai,,Meteorology Department,Mullaitivu,,9.143488,80.27504,1,2026-12-02 01:05:21
+2026-12-02 00:30:00,2026-12-02 06:00:00,+05:30,ARGWFP 20,ARGWFP 20,ASC_Thunukkai,,Meteorology Department,Mullaitivu,,9.143488,80.27504,2,2026-12-02 01:05:21
