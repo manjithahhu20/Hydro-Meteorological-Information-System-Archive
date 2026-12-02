@@ -761,4 +761,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-02 04:30:00,2026-12-02 10:00:00,+05:30,ARGAPURA01,ARGAPURA01,Agrarian Servise Center Medawachchiya,,Meteorology Department,Anuradhapura,,8.543984,80.488484,6,2026-12-02 06:05:18
 2026-12-02 05:30:00,2026-12-02 11:00:00,+05:30,ARGAPURA01,ARGAPURA01,Agrarian Servise Center Medawachchiya,,Meteorology Department,Anuradhapura,,8.543984,80.488484,3.5,2026-12-02 07:05:23
 2026-12-02 06:30:00,2026-12-02 12:00:00,+05:30,ARGAPURA01,ARGAPURA01,Agrarian Servise Center Medawachchiya,,Meteorology Department,Anuradhapura,,8.543984,80.488484,2.5,2026-12-02 08:05:20
-2026-12-02 07:30:00,2026-12-02 13:00:00,+05:30,ARGAPURA01,ARGAPURA01,Agrarian Servise Center Medawachchiya,,Meteorology Department,Anuradhapura,,8.543984,80.488484,1.5,2026-12-02 08:05:20
+2026-12-02 07:30:00,2026-12-02 13:00:00,+05:30,ARGAPURA01,ARGAPURA01,Agrarian Servise Center Medawachchiya,,Meteorology Department,Anuradhapura,,8.543984,80.488484,5,2026-12-02 09:05:19
+2026-12-02 08:30:00,2026-12-02 14:00:00,+05:30,ARGAPURA01,ARGAPURA01,Agrarian Servise Center Medawachchiya,,Meteorology Department,Anuradhapura,,8.543984,80.488484,2.5,2026-12-02 09:05:19
