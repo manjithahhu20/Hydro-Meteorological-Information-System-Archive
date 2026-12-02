@@ -736,7 +736,7 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-01 04:30:00,2026-12-01 10:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-01 05:05:21
 2026-12-01 05:30:00,2026-12-01 11:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-01 06:05:19
 2026-12-01 06:30:00,2026-12-01 12:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-02 07:05:23
-2026-12-01 07:30:00,2026-12-01 13:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,1,2026-12-01 08:05:22
+2026-12-01 07:30:00,2026-12-01 13:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-02 08:05:20
 2026-12-01 08:30:00,2026-12-01 14:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-01 08:50:00
 2026-12-01 09:30:00,2026-12-01 15:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-01 10:05:22
 2026-12-01 10:30:00,2026-12-01 16:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-01 11:05:28
@@ -759,4 +759,5 @@ hour_utc,hour_local,local_utc_offset,device,device_id,device_name,station_name,i
 2026-12-02 03:30:00,2026-12-02 09:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,11,2026-12-02 05:05:21
 2026-12-02 04:30:00,2026-12-02 10:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,4,2026-12-02 06:05:18
 2026-12-02 05:30:00,2026-12-02 11:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-02 06:05:18
-2026-12-02 06:30:00,2026-12-02 12:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-02 07:05:23
+2026-12-02 06:30:00,2026-12-02 12:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0.5,2026-12-02 08:05:20
+2026-12-02 07:30:00,2026-12-02 13:00:00,+05:30,ARGMUL04,ARGMUL04,"Agrarian Service Center ,Alapilli",,Meteorology Department,Mullaitivu,,9.175678,80.849687,0,2026-12-02 08:05:20
